@@ -229,7 +229,7 @@ Palmer](https://sccn.ucsd.edu/~jason/amica_web.html).
     input parameters
 
 
-![600px](AMICA_plugin_setting.png
+![600px](AMICA_plugin_setting.png)
 
 -   **Using matlab script**: sample script below:
 
