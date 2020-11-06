@@ -77,7 +77,7 @@ other ICA approaches in terms of obtaining higher mutual information
 reduction and more near-dipolar ICs.
 
 
-![400px](Delorme_mir.png)
+![400px](Delorme_MIR.png)
 
 
 This reason itself already makes AMICA attractive. But AMICA has a
@@ -145,7 +145,7 @@ The figure below gives a schematic overview of the architecture of AMICA
 and its models.
 
 
-![800px](Amica_diagram.png)
+![800px](AMICA_diagram.png)
 
 
 AMICA consists of three layers of mixing:
@@ -172,7 +172,7 @@ How to run AMICA? Option 1: AMICA plugin for EEGLAB
 
 
 [300px\|thumb\|right\|upright=3\|Manage EEGLAB extensions --\> Data
-processing extensions](Plugin_manager_highlight.PNG)
+processing extensions](Plugin_manager_highlight.png)
 
 
 ### Download AMICA
@@ -229,7 +229,7 @@ Palmer](https://sccn.ucsd.edu/~jason/amica_web.html).
     input parameters
 
 
-![600px](Amica_plugin_setting.PNG)
+![600px](AMICA_plugin_setting.PNG)
 
 
 -   **Using matlab script**: sample script below:
@@ -322,19 +322,19 @@ the script.
 4\. **Upload the zipped folder to NSG:**
 
 
-[800px](/file:NSG_upload_data.PNG "wikilink")
+[800px](NSG_upload_data.png)
 
 
 5\. **Create new task and set input parameters:**
 
 
-[400px](/file:Amica_nsg_task.PNG "wikilink")
+[400px](AMICA_nsg_task.png)
 
 
 When you click the *set parameters* button, you will see the tab below:
 
 
-[600px](/file:Amica_nsg_par.PNG "wikilink")
+[600px](AMICA_nsg_par.png)
 
 
 For running AMICA, <span style="color:#0000FF">make sure the number of
@@ -346,7 +346,7 @@ hyperlink on any of the parameter setting description will lead you to
 the below advanced help message:
 
 
-[700px](/file:Amica_nsg_par_help.PNG "wikilink")
+[700px](AICA_nsg_par_help.png)
 
 
 6\. **Save and run task, view submitted job status, and download the
@@ -355,7 +355,7 @@ page](https://sccn.ucsd.edu/wiki/EEGLAB_on_NSG#How_to_use_the_Open_EEGLAB_Portal
 for detailed instructions.
 
 
-[600px\|Sample output files](/file:Amica_output.PNG "wikilink")
+[600px\|Sample output files](AMICA_output.png)
 
 
 ### Through EEGLAB plugin - nsgportal
@@ -394,15 +394,15 @@ San Diego Supercomputer Center
 -   Comet CPU spec: Intel Xeon E5-2680v3 processors, 2.5 GHz.
 
 
-[300px](/file:Runtime_cores.PNG "wikilink")
-[300px](/file:Runtime_nodes.PNG "wikilink")
+[300px](Runtime_cores.png)
+[300px](Runtime_nodes.png)
 
 
 Below is the runtime analysis of AMICA on different datasets with
 various sizes using 1 node, 24 cores.
 
 
-[500px](/file:Runtime_dataset.PNG "wikilink")
+[500px](Runtime_dataset.png)
 
 
 How to analyze AMICA results?
