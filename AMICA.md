@@ -134,7 +134,7 @@ access to 24 cores per node and potentially to multiple nodes on the
 supercomputer, the runtime of AMICA can be significantly reduced. More
 details on how to get access to NSG and how to run AMICA on NSG, please
 see
-[below](https://sccn.ucsd.edu/wiki/AMICA#How_to_run_AMICA.3F_Option_2:_Neuroscience_Gateway_.28NSG.29).
+[below](https://github.com/japalmer29/amica/wiki/AMICA#how-to-run-amica-option-2-neuroscience-gateway-nsg).
 
 What is AMICA?
 --------------
