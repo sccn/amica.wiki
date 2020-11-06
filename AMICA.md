@@ -171,7 +171,7 @@ How to run AMICA? Option 1: AMICA plugin for EEGLAB
 ---------------------------------------------------
 
 
-[300px\|thumb\|right\|upright=3\|Manage EEGLAB extensions --\> Data
+![300px\|thumb\|right\|upright=3\|Manage EEGLAB extensions --\> Data
 processing extensions](Plugin_manager_highlight.png)
 
 
@@ -313,7 +313,7 @@ available by setting *numproc* larger than 1 (max 4 nodes). Be sure to
 make the number consistent with the input parameters set while
 submitting the job on NSG (see step 4).
 
-[300px\|thumb\|right\|Sample data folder for
+![300px\|thumb\|right\|Sample data folder for
 NSG](/file:NSG_data_folder.png "wikilink") 3. **Prepare a data folder:**
 make sure you have the following files in the folder: (1) a Matlab
 script, which runs AMICA analysis, and (2) EEG data file(s) called in
@@ -322,19 +322,19 @@ the script.
 4\. **Upload the zipped folder to NSG:**
 
 
-[800px](NSG_upload_data.png)
+![800px](NSG_upload_data.png)
 
 
 5\. **Create new task and set input parameters:**
 
 
-[400px](AMICA_nsg_task.png)
+![400px](AMICA_nsg_task.png)
 
 
 When you click the *set parameters* button, you will see the tab below:
 
 
-[600px](AMICA_nsg_par.png)
+![600px](AMICA_nsg_par.png)
 
 
 For running AMICA, <span style="color:#0000FF">make sure the number of
@@ -346,7 +346,7 @@ hyperlink on any of the parameter setting description will lead you to
 the below advanced help message:
 
 
-[700px](AICA_nsg_par_help.png)
+![700px](AICA_nsg_par_help.png)
 
 
 6\. **Save and run task, view submitted job status, and download the
@@ -355,7 +355,7 @@ page](https://sccn.ucsd.edu/wiki/EEGLAB_on_NSG#How_to_use_the_Open_EEGLAB_Portal
 for detailed instructions.
 
 
-[600px\|Sample output files](AMICA_output.png)
+![600px\|Sample output files](AMICA_output.png)
 
 
 ### Through EEGLAB plugin - nsgportal
@@ -394,15 +394,15 @@ San Diego Supercomputer Center
 -   Comet CPU spec: Intel Xeon E5-2680v3 processors, 2.5 GHz.
 
 
-[300px](Runtime_cores.png)
-[300px](Runtime_nodes.png)
+![300px](Runtime_cores.png)
+![300px](Runtime_nodes.png)
 
 
 Below is the runtime analysis of AMICA on different datasets with
 various sizes using 1 node, 24 cores.
 
 
-[500px](Runtime_dataset.png)
+![500px](Runtime_dataset.png)
 
 
 How to analyze AMICA results?
