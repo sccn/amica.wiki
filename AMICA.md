@@ -262,7 +262,7 @@ supercomputer](https://ucsdnews.ucsd.edu/pressrelease/sdsc_to_double_comet_super
 of the [San Diego Supercomputer Center](https://sdsc.edu/). NSG accounts
 are free and are not limited to US users, but the portal may only be
 used for non-commercial purposes. You can visit [EEGLAB on
-NSG](https://sccn.ucsd.edu/wiki/EEGLAB_on_NSG) page for more
+NSG](https://github.com/sccn/nsgportal/wiki) page for more
 information.
 
 Computationally expensive operations such as AMICA analysis will be
@@ -274,7 +274,7 @@ the runtime of AMICA and the expense of local computing resources.
 
 1\. **Create an NSG account and login:** Follow the [instructions -
 EEGLAB on
-NSG](https://sccn.ucsd.edu/wiki/EEGLAB_on_NSG#How_to_use_the_Open_EEGLAB_Portal)
+NSG](https://github.com/sccn/nsgportal/wiki)
 
 2\. **Prepare a MATLAB script that runs AMICA:** You can also include
 EEGLAB preprocessing steps and post-analyses. A sample code below:
@@ -350,7 +350,7 @@ the below advanced help message:
 
 6\. **Save and run task, view submitted job status, and download the
 output file:** See the [EEGLAB on NSG
-page](https://sccn.ucsd.edu/wiki/EEGLAB_on_NSG#How_to_use_the_Open_EEGLAB_Portal)
+page](https://github.com/sccn/nsgportal/wiki)
 for detailed instructions.
 
 
