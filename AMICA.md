@@ -77,7 +77,7 @@ other ICA approaches in terms of obtaining higher mutual information
 reduction and more near-dipolar ICs.
 
 
-![400px](Delorme_mir.png)
+![400px](Delorme_MIR.png)
 
 
 This reason itself already makes AMICA attractive. But AMICA has a
@@ -134,7 +134,7 @@ access to 24 cores per node and potentially to multiple nodes on the
 supercomputer, the runtime of AMICA can be significantly reduced. More
 details on how to get access to NSG and how to run AMICA on NSG, please
 see
-[below](https://sccn.ucsd.edu/wiki/AMICA#How_to_run_AMICA.3F_Option_2:_Neuroscience_Gateway_.28NSG.29).
+[below](https://github.com/japalmer29/amica/wiki/AMICA#how-to-run-amica-option-2-neuroscience-gateway-nsg).
 
 What is AMICA?
 --------------
@@ -145,7 +145,7 @@ The figure below gives a schematic overview of the architecture of AMICA
 and its models.
 
 
-![800px](Amica_diagram.png)
+![800px](AMICA_diagram.png)
 
 
 AMICA consists of three layers of mixing:
@@ -171,8 +171,8 @@ How to run AMICA? Option 1: AMICA plugin for EEGLAB
 ---------------------------------------------------
 
 
-[300px\|thumb\|right\|upright=3\|Manage EEGLAB extensions --\> Data
-processing extensions](Plugin_manager_highlight.PNG)
+![300px\|thumb\|right\|upright=3\|Manage EEGLAB extensions --\> Data
+processing extensions](Plugin_manager_highlight.png)
 
 
 ### Download AMICA
@@ -229,8 +229,7 @@ Palmer](https://sccn.ucsd.edu/~jason/amica_web.html).
     input parameters
 
 
-![600px](Amica_plugin_setting.PNG)
-
+![600px](AMICA_plugin_setting.png)
 
 -   **Using matlab script**: sample script below:
 
@@ -263,7 +262,7 @@ supercomputer](https://ucsdnews.ucsd.edu/pressrelease/sdsc_to_double_comet_super
 of the [San Diego Supercomputer Center](https://sdsc.edu/). NSG accounts
 are free and are not limited to US users, but the portal may only be
 used for non-commercial purposes. You can visit [EEGLAB on
-NSG](https://sccn.ucsd.edu/wiki/EEGLAB_on_NSG) page for more
+NSG](https://github.com/sccn/nsgportal/wiki) page for more
 information.
 
 Computationally expensive operations such as AMICA analysis will be
@@ -275,7 +274,7 @@ the runtime of AMICA and the expense of local computing resources.
 
 1\. **Create an NSG account and login:** Follow the [instructions -
 EEGLAB on
-NSG](https://sccn.ucsd.edu/wiki/EEGLAB_on_NSG#How_to_use_the_Open_EEGLAB_Portal)
+NSG](https://github.com/sccn/nsgportal/wiki)
 
 2\. **Prepare a MATLAB script that runs AMICA:** You can also include
 EEGLAB preprocessing steps and post-analyses. A sample code below:
@@ -313,8 +312,8 @@ available by setting *numproc* larger than 1 (max 4 nodes). Be sure to
 make the number consistent with the input parameters set while
 submitting the job on NSG (see step 4).
 
-[300px\|thumb\|right\|Sample data folder for
-NSG](/file:NSG_data_folder.png "wikilink") 3. **Prepare a data folder:**
+![300px\|thumb\|right\|Sample data folder for
+NSG](NSG_data_folder.png) 3. **Prepare a data folder:**
 make sure you have the following files in the folder: (1) a Matlab
 script, which runs AMICA analysis, and (2) EEG data file(s) called in
 the script.
@@ -322,19 +321,19 @@ the script.
 4\. **Upload the zipped folder to NSG:**
 
 
-[800px](/file:NSG_upload_data.PNG "wikilink")
+![800px](NSG_upload_data.png)
 
 
 5\. **Create new task and set input parameters:**
 
 
-[400px](/file:Amica_nsg_task.PNG "wikilink")
+![400px](Amica_nsg_task.png)
 
 
 When you click the *set parameters* button, you will see the tab below:
 
 
-[600px](/file:Amica_nsg_par.PNG "wikilink")
+![600px](Amica_nsg_par.png)
 
 
 For running AMICA, <span style="color:#0000FF">make sure the number of
@@ -346,16 +345,16 @@ hyperlink on any of the parameter setting description will lead you to
 the below advanced help message:
 
 
-[700px](/file:Amica_nsg_par_help.PNG "wikilink")
+![700px](Amica_nsg_par_help.png)
 
 
 6\. **Save and run task, view submitted job status, and download the
 output file:** See the [EEGLAB on NSG
-page](https://sccn.ucsd.edu/wiki/EEGLAB_on_NSG#How_to_use_the_Open_EEGLAB_Portal)
+page](https://github.com/sccn/nsgportal/wiki)
 for detailed instructions.
 
 
-[600px\|Sample output files](/file:Amica_output.PNG "wikilink")
+![600px\|Sample output files](Amica_output.png)
 
 
 ### Through EEGLAB plugin - nsgportal
@@ -394,15 +393,15 @@ San Diego Supercomputer Center
 -   Comet CPU spec: Intel Xeon E5-2680v3 processors, 2.5 GHz.
 
 
-[300px](/file:Runtime_cores.PNG "wikilink")
-[300px](/file:Runtime_nodes.PNG "wikilink")
+![300px](Runtime_cores.png)
+![300px](Runtime_nodes.png)
 
 
 Below is the runtime analysis of AMICA on different datasets with
 various sizes using 1 node, 24 cores.
 
 
-[500px](/file:Runtime_dataset.PNG "wikilink")
+![500px](Runtime_dataset.png)
 
 
 How to analyze AMICA results?
