@@ -1,12 +1,5 @@
----
-layout: default
-title: Amica Download
-permalink: /Amica_Download.html
-parent: Docs
----
-
 The information on this page may not be up-to-date, please [visit this
-page](https://sccn.ucsd.edu/wiki/AMICA#Download_AMICA) for detailed
+page](https://github.com/japalmer29/amica/wiki/AMICA#download-amica) for detailed
 instructions on downloading, installing, and running AMICA.
 
 <font size=3> </font>
@@ -18,19 +11,19 @@ instructions on downloading, installing, and running AMICA.
 
 32 bit
 
-[64 bit](/Media:amica12lnx64.zip "wikilink")
+[64 bit](Amica12lnx64.zip)
 
 ### Windows
 
 32 bit
 
-[64 bit](/Media:Amica12win64.zip "wikilink")
+[64 bit](Amica12win64.zip)
 
 ### Mac
 
-[32 bit](/Media:Amica12mac32.zip "wikilink")
+[32 bit](Amica12mac32.zip)
 
-[64 bit](/Media:Amica12mac64.zip "wikilink")
+[64 bit](Amica12mac64.zip)
 
 To run the mac binary:
 
@@ -64,7 +57,7 @@ path.
 
 ### Sample Data
 
-[Sample datafile (32 channels)](/Media:Eeglab_testdat.zip "wikilink")
+[Sample datafile (32 channels)](Eeglab_testdat.zip)
 
 **Compiling**
 -------------
