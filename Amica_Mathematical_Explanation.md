@@ -57,8 +57,10 @@ Suppose our basis vectors and source vectors are given by:
 
 In Matlab:
 
-`A = [1 4 ; 4 1];`
-`x = A*s;`
+```
+A = [1 4 ; 4 1];
+x = A*s;
+```
 
 
 ![900px](Ica24.png)
@@ -119,12 +121,14 @@ To further illustrate the non-uniqueness of the PCA basis, consider the
 following figure in which <m>\\mathcal{GG}(s;0,1,1)</m> (i.e. Laplacian)
 sources are combined with the linear matrix,
 
-`N = 2000;`
-`A = [1 2 ; 4 0.1];`
-`A(:,1)=A(:,1)/norm(A(:,1));`
-`A(:,2)=A(:,2)/norm(A(:,2));`
-`s = gg6(2,N,[0 0],[1 3],[1 1]);`
-`x = A*s;`
+```
+N = 2000;
+A = [1 2 ; 4 0.1];
+A(:,1)=A(:,1)/norm(A(:,1));
+A(:,2)=A(:,2)/norm(A(:,2));
+s = gg6(2,N,[0 0],[1 3],[1 1]);
+x = A*s;
+```
 
 We produce two sets of decorrelated sources, one that simply projects
 onto the eigenvectors, and the other which uses the unique symmetric
@@ -132,10 +136,12 @@ square root "sphering" matrix (see [Linear Representations and Basis
 Vectors](Linear_Representations_and_Basis_Vectors) for more
 detail.)
 
-`[V,D] = eig(x*x'/N);`
-`Di = diag(sqrt(1./diag(D)));`
-`u = Di * V' * x;`
-`y = V * Di * V' * x;`
+```
+[V,D] = eig(x*x'/N);
+Di = diag(sqrt(1./diag(D)));
+u = Di * V' * x;
+y = V * Di * V' * x;
+```
 
 
 ![1000px](Pca_p1.png)
@@ -143,8 +149,10 @@ detail.)
 
 Similarly for <m>\\mathcal{GG}(s;0,1,10)</m> sources,
 
-`s = gg6(2,2000,[0 0],[1 3],[10 10]);`
-`x = A*s;`
+```
+s = gg6(2,2000,[0 0],[1 3],[10 10]);
+x = A*s;
+```
 
 
 ![1000px](Pca_p10.png)
@@ -156,8 +164,10 @@ variables are uncorrelated, then they are independent as well.
 Futhermore, linear combinations or Gaussians are Gaussian. So linearly
 mixed Gaussian data is Gaussian with covariance matrix,
 
-`s = gg6(2,2000,[0 0],[1 3],[2 2]);`
-`x = A*s;`
+```
+s = gg6(2,2000,[0 0],[1 3],[2 2]);
+x = A*s;
+```
 
 
 <m> \\mathbf{\\Sigma} = \\mathbf{A}\\mathbf{D}\\mathbf{A}^T </m>
@@ -189,9 +199,11 @@ Basic ICA
 
 Let's take some two dimensional data following the ICA model.
 
-`s = gg6(2,2000,[0 0],[1 3],[1 1]);`
-`A = [1 2 ; 4 0.1];`
-`x = A*s;`
+```
+s = gg6(2,2000,[0 0],[1 3],[1 1]);
+A = [1 2 ; 4 0.1];
+x = A*s;
+```
 
 The program amica_ex.m will be used to illustrate ICA using the Amica
 algorithm. The output is shown below:
@@ -203,8 +215,10 @@ algorithm. The output is shown below:
 We can also experiment with multimodal sources using the function
 ggrandmix0.m:
 
-`s = ggrandmix0(2,20000,3); % random 2 x 20000 source matrix, with 3 mixtures in each source density`
-`x = A*s;`
+```
+s = ggrandmix0(2,20000,3); % random 2 x 20000 source matrix, with 3 mixtures in each source density
+x = A*s;
+```
 
 
 ![800px](Ica2.png)
