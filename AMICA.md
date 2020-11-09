@@ -196,7 +196,7 @@ page](https://sccn.ucsd.edu/wiki/EEGLAB_Extensions).
 
 Note: the following sources may not be up-to-date
 
--   Amica_Download on wiki: <https://sccn.ucsd.edu/wiki/Amica_Download>
+-   Amica Download on wiki: [Amica Download](Amica-Download)
 
 ### Install AMICA
 
