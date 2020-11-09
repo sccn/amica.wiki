@@ -29,7 +29,8 @@ Functions](Random_Variables_and_Probability_Density_Functions)
 Let us consider first the case of two independent Generalized Gaussian
 sources with shape parameter <m>\\rho = 3/2</m>.
 
-
+<img src="/cgi-bin/mathtex.cgi?f(x)=\int_{-\infty}^xe^{-t^2}dt"
+    alt="" border=0 align="middle">
 <m> \\parstyle \\begin{eqnarray\*} S_1 \\sim \\mathcal{GG}(s_1;0,1,3/2)
 \\\\ S_2 \\sim \\mathcal{GG}(s_2;0,3,3/2) \\end{eqnarray\*} </m>
 
