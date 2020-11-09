@@ -114,7 +114,7 @@ the decorrelating matrices are all determined solely based on the
 covariance matrix, it is impossible to determine a unique linear basis
 from the covariance alone. Matrices, unlike scalar real numbers,
 gnerally have an infinite number of "square roots". See
-[Linear_Representations_and_Basis_Vectors](Linear_Representations_and_Basis_Vectors)
+[Linear Representations and Basis Vectors](Linear-Representations-and-Basis-Vectors)
 for more information. As shown in that section, PCA can be used to
 determine the subspace in which the data resides if it is not full rank.
 
@@ -134,7 +134,7 @@ x = A*s;
 We produce two sets of decorrelated sources, one that simply projects
 onto the eigenvectors, and the other which uses the unique symmetric
 square root "sphering" matrix (see [Linear Representations and Basis
-Vectors](Linear_Representations_and_Basis_Vectors) for more
+Vectors](Linear-Representations-and-Basis-Vectors) for more
 detail.)
 
 ```
