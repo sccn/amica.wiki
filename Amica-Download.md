@@ -64,13 +64,14 @@ path.
 
 ### Mac
 
-`mv libiomp5dylib /home/me/lib/libiomp5.dylib`
-`export DYLD_LIBRARY_PATH=/home/me/lib`
+```mv libiomp5dylib /home/me/lib/libiomp5.dylib
+export DYLD_LIBRARY_PATH=/home/me/lib
 
-`../mpich2/bin/mpif90 -fpp -openmp /Developer/opt/intel/mkl/lib/libmkl_core.a \`
-`/Developer/opt/intel/mkl/lib/libmkl_intel_thread.a /Developer/opt/intel/mkl/lib/libmkl_intel_lp64.a \`
-`amica12.f90 funmod2.f90 -mssse3 -o amica12mac64 -O3`
+../mpich2/bin/mpif90 -fpp -openmp /Developer/opt/intel/mkl/lib/libmkl_core.a \
+/Developer/opt/intel/mkl/lib/libmkl_intel_thread.a /Developer/opt/intel/mkl/lib/libmkl_intel_lp64.a \
+amica12.f90 funmod2.f90 -mssse3 -o amica12mac64 -O3
 
-`../mpich2/bin/mpif90 -fpp -openmp /Developer/opt/intel/mkl/lib/libmkl_core.a \`
-`/Developer/opt/intel/mkl/lib/libmkl_intel_thread.a /Developer/opt/intel/mkl/lib/libmkl_intel.a \`
-` amica12.f90 funmod2.f90 -msse3 -o amica12mac32 -O3`
+../mpich2/bin/mpif90 -fpp -openmp /Developer/opt/intel/mkl/lib/libmkl_core.a \
+/Developer/opt/intel/mkl/lib/libmkl_intel_thread.a /Developer/opt/intel/mkl/lib/libmkl_intel.a \
+ amica12.f90 funmod2.f90 -msse3 -o amica12mac32 -O3
+```
