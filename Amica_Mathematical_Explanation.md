@@ -15,16 +15,16 @@ from the Generalized Gaussian distribution. A description, as well as
 the notation we will use for the Generalized Gaussian density can be
 found here:
 
-[Generalized Gaussian Density](Generalized Gaussian Probability Density Function)
+[Generalized Gaussian Density](Generalized-Gaussian-Probability-Density-Function)
 
 Further mathematical background and detail can be found at the following
 pages:
 
 [Linear Representations and Basis
-Vectors](Linear Representations and Basis Vectors)
+Vectors](Linear-Representations-and-Basis-Vectors)
 
 [Random Variables and Probability Density
-Functions](Random Variables and Probability Density Functions)
+Functions](Random-Variables-and-Probability-Density-Functions)
 
 Let us consider first the case of two independent Generalized Gaussian
 sources with shape parameter <m>\\rho = 3/2</m>.
