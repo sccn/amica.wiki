@@ -27,34 +27,24 @@ Vectors](Linear_Representations_and_Basis_Vectors)
 Functions](Random_Variables_and_Probability_Density_Functions)
 
 Let us consider first the case of two independent Generalized Gaussian
-sources with shape parameter <m>\\rho = 3/2</m>.
-
-<img src="/cgi-bin/mathtex.cgi?f(x)=\int_{-\infty}^xe^{-t^2}dt"
-    alt="" border=0 align="middle">
-<m> \\parstyle \\begin{eqnarray\*} S_1 \\sim \\mathcal{GG}(s_1;0,1,3/2)
-\\\\ S_2 \\sim \\mathcal{GG}(s_2;0,3,3/2) \\end{eqnarray\*} </m>
-
+sources with shape parameter <img src="https://latex.codecogs.com/svg.latex?\rho = 3/2">.
+<img src="https://latex.codecogs.com/svg.latex?   S_1 \sim \mathcal{GG}(s_1;0,1,3/2)\\ S_2 \sim \mathcal{GG}(s_2;0,3,3/2)  ">
 
 In Matlab, using the function gg6.m (available in the Matlab code
 section of the above Generalized Gaussian link), we can generate
-<m>N=2000</m> of these sources with the command:
-
+<img src="https://latex.codecogs.com/svg.latex?N=2000"> of these sources with the command:
 `s = gg6(2,2000,[0 0],[1 3],[1.5 1.5]);`
 
 Suppose our basis vectors and source vectors are given by:
 
 
-<m> \\parstyle \\begin{eqnarray\*} \\mathbf{a}_1 =
-\\left\[\\begin{matrix}1\\\\4\\end{matrix}\\right\], \\quad
-\\mathbf{a}_2 = \\left\[\\begin{matrix}4\\\\1\\end{matrix}\\right\],
-\\quad \\mathbf{A} = \[\\mathbf{a}_1\\, \\mathbf{a}_2\], \\quad
-\\mathbf{s} = \\left\[\\begin{matrix}s_1\\\\s_2\\end{matrix}\\right\]
-\\end{eqnarray\*} </m>
+<img src="https://latex.codecogs.com/svg.latex?   \mathbf{a}_1 =\left\[\begin{matrix}1\\4\end{matrix}\right\], \quad
+\mathbf{a}_2 = \left\[\begin{matrix}4\\1\end{matrix}\right\],
+\quad \mathbf{A} = \[\mathbf{a}_1\, \mathbf{a}_2\], \quad
+\mathbf{s} = \left\[\begin{matrix}s_1\\s_2\end{matrix}\right\]
+ ">
 
-
-<m> \\parstyle \\begin{eqnarray\*} \\mathbf{x} = \\mathbf{A} \\mathbf{s}
-\\end{eqnarray\*} </m>
-
+<img src="https://latex.codecogs.com/svg.latex?   \mathbf{x} = \mathbf{A} \mathbf{s} ">
 
 In Matlab:
 
@@ -78,39 +68,29 @@ does not uniquely determine the basis associated with the linear model
 of the data,
 
 
-<m> \\mathbf{x} = \\mathbf{A}\\mathbf{s}\\\\ </m>
-
+<img src="https://latex.codecogs.com/svg.latex? \mathbf{x} = \mathbf{A}\mathbf{s}\ ">
 
 PCA is only concerned with the second order (variance) characteristics
-of the data, specifically the mean, <m>\\mathbf{\\mu}</m>, and
-covariance,
+of the data, specifically the mean, <img src="https://latex.codecogs.com/svg.latex?\mathbf{\mu}">, andcovariance,
 
 
-<m> \\mathbf{\\Sigma} \\triangleq \\frac{1}{T} \\sum_{t=1}^T
-(\\mathbf{x}_t-\\mathbf{\\mu})(\\mathbf{x}_t-\\mathbf{\\mu})^T\\\\
-</m>
-
+<img src="https://latex.codecogs.com/svg.latex? \mathbf{\Sigma} \triangleq \frac{1}{T} \sum_{t=1}^T(\mathbf{x}_t-\mathbf{\mu})(\mathbf{x}_t-\mathbf{\mu})^T\\
+">
 
 For independent sources combined linearly, the covariance matrix is just
 (assuming zero mean),
 
 
-<m> \\mathbf{\\Sigma} = \\frac{1}{T} \\sum_{t=1}^T \\mathbf{x}_t
-\\mathbf{x}_t^T = \\frac{1}{T} \\sum_{t=1}^T \\mathbf{A}
-\\mathbf{s}_t \\mathbf{s}_t^T \\mathbf{A}^T = \\mathbf{A} \\left(
-\\frac{1}{T} \\sum_{t=1}^T \\mathbf{s}_t \\mathbf{s}_t^T\\right)
-\\mathbf{A}^T = \\mathbf{A}\\mathbf{D}\\mathbf{A}^T </m>
+<img src="https://latex.codecogs.com/svg.latex? \mathbf{\Sigma} = \frac{1}{T} \sum_{t=1}^T \mathbf{x}_t\mathbf{x}_t^T = \frac{1}{T} \sum_{t=1}^T \mathbf{A}
+\mathbf{s}_t \mathbf{s}_t^T \mathbf{A}^T = \mathbf{A} \left(
+\frac{1}{T} \sum_{t=1}^T \mathbf{s}_t \mathbf{s}_t^T\right)
+\mathbf{A}^T = \mathbf{A}\mathbf{D}\mathbf{A}^T ">
 
+where <img src="https://latex.codecogs.com/svg.latex?\mathbf{D}"> is the diagonal matrix of source variances.Thus any basis, <img src="https://latex.codecogs.com/svg.latex?\mathbf{A}">, satisfying,
 
-where <m>\\mathbf{D}</m> is the diagonal matrix of source variances.
-Thus any basis, <m>\\mathbf{A}</m>, satisfying,
+<img src="https://latex.codecogs.com/svg.latex? \mathbf{\Sigma} = \mathbf{A}\mathbf{D}\mathbf{A}^T ">
 
-
-<m> \\mathbf{\\Sigma} = \\mathbf{A}\\mathbf{D}\\mathbf{A}^T </m>
-
-
-will lead to a covariance matrix of <m>\\mathbf{\\Sigma}</m>. And since
-the decorrelating matrices are all determined solely based on the
+will lead to a covariance matrix of <img src="https://latex.codecogs.com/svg.latex?\mathbf{\Sigma}">. And sincethe decorrelating matrices are all determined solely based on the
 covariance matrix, it is impossible to determine a unique linear basis
 from the covariance alone. Matrices, unlike scalar real numbers,
 gnerally have an infinite number of "square roots". See
@@ -119,8 +99,7 @@ for more information. As shown in that section, PCA can be used to
 determine the subspace in which the data resides if it is not full rank.
 
 To further illustrate the non-uniqueness of the PCA basis, consider the
-following figure in which <m>\\mathcal{GG}(s;0,1,1)</m> (i.e. Laplacian)
-sources are combined with the linear matrix,
+following figure in which <img src="https://latex.codecogs.com/svg.latex?\mathcal{GG}(s;0,1,1)"> (i.e. Laplacian)sources are combined with the linear matrix,
 
 ```
 N = 2000;
@@ -148,8 +127,7 @@ y = V * Di * V' * x;
 ![1000px](Pca_p1.png)
 
 
-Similarly for <m>\\mathcal{GG}(s;0,1,10)</m> sources,
-
+Similarly for <img src="https://latex.codecogs.com/svg.latex?\mathcal{GG}(s;0,1,10)"> sources,
 ```
 s = gg6(2,2000,[0 0],[1 3],[10 10]);
 x = A*s;
@@ -171,11 +149,9 @@ x = A*s;
 ```
 
 
-<m> \\mathbf{\\Sigma} = \\mathbf{A}\\mathbf{D}\\mathbf{A}^T </m>
+<img src="https://latex.codecogs.com/svg.latex? \mathbf{\Sigma} = \mathbf{A}\mathbf{D}\mathbf{A}^T ">
 
-
-And any of the infinite number of root matrices <m>\\mathbf{A}</m>
-satisfying this equation will yield Gaussian data with identical
+And any of the infinite number of root matrices <img src="https://latex.codecogs.com/svg.latex?\mathbf{A}">satisfying this equation will yield Gaussian data with identical
 statistics to the observed data.
 
 
@@ -235,14 +211,10 @@ model. The likelihood of the data from a single time point, then is
 given by,
 
 
-<m> p(\\mathbf{x}_t) = \\sum_{h=1}^M \\gamma_h \\,
-p_h(\\mathbf{x}_t;\\mathbf{A}_h,\\theta_h), \\quad \\sum_{h=1}^M
-\\gamma_h = 1, \\quad \\gamma_h\\ge0, \\,\\,h = 1,\\ldots,M </m>
+<img src="https://latex.codecogs.com/svg.latex? p(\mathbf{x}_t) = \sum_{h=1}^M \gamma_h \,p_h(\mathbf{x}_t;\mathbf{A}_h,\theta_h), \quad \sum_{h=1}^M
+\gamma_h = 1, \quad \gamma_h\ge0, \,\,h = 1,\ldots,M ">
 
-
-where <m>\\mathbf{A}_h</m> and <m>\\theta_h</m> are the mixing matrix
-and density parameters associated with model <m>h</m>.
-
+where <img src="https://latex.codecogs.com/svg.latex?\mathbf{A}_h</m> and <m>\theta_h"> are the mixing matrixand density parameters associated with model <img src="https://latex.codecogs.com/svg.latex?h">.
 
 ![500px](Gg_clb.png)
 
@@ -267,16 +239,10 @@ The output is shown below:
 
 
 Given a mixture model, we can use Bayes' Rule to determine the posterior
-probability that model <m>h</m> generated the data at time point
-<m>t</m>. Let <m>M_t</m> be the index of the model active at time point
-<m>t</m>. Then for the probability of model <m>h</m> given
-<m>\\mathbf{x}_t</m>, we have,
+probability that model <img src="https://latex.codecogs.com/svg.latex?h"> generated the data at time point<img src="https://latex.codecogs.com/svg.latex?t</m>. Let <m>M_t"> be the index of the model active at time point<img src="https://latex.codecogs.com/svg.latex?t</m>. Then for the probability of model <m>h"> given<img src="https://latex.codecogs.com/svg.latex?\mathbf{x}_t">, we have,
 
-
-<m> P(M_t=h \| \\mathbf{x}_t) \\; = \\; \\frac{p(\\mathbf{x}_t \|
-M_t=h) P(M_t=h)} {\\sum_{j=1}^M p(\\mathbf{x}_t \| M_t=j) P(M_t=j)}
-</m>
-
+<img src="https://latex.codecogs.com/svg.latex? P(M_t=h \| \mathbf{x}_t) \; = \; \frac{p(\mathbf{x}_t \|M_t=h) P(M_t=h)} {\sum_{j=1}^M p(\mathbf{x}_t \| M_t=j) P(M_t=j)}
+">
 
 A plot of the posterior log likelihood given each model is shown below.
 <center>

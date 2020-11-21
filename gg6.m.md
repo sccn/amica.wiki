@@ -1,3 +1,6 @@
+<img src="https://latex.codecogs.com/svg.latex?S_1%20%5Csim%20%5Cmathcal%7BGG%7D(s_1;0,1,3/2)%20%5C%5CS_2%20%5Csim%20%5Cmathcal%7BGG%7D(s_2;0,3,3/2)">
+
+
 
 <img src="/cgi-bin/mathtex.cgi?f(x)=\int_{-\infty}^xe^{-t^2}dt"
     alt="" border=0 align="middle">
