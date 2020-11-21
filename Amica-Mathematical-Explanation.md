@@ -15,16 +15,16 @@ from the Generalized Gaussian distribution. A description, as well as
 the notation we will use for the Generalized Gaussian density can be
 found here:
 
-[Generalized Gaussian Density](Generalized_Gaussian)
+[Generalized Gaussian Density](Generalized-Gaussian-Probability-Density-Function)
 
 Further mathematical background and detail can be found at the following
 pages:
 
 [Linear Representations and Basis
-Vectors](Linear_Representations_and_Basis_Vectors)
+Vectors](Linear-Representations-and-Basis-Vectors)
 
 [Random Variables and Probability Density
-Functions](Random_Variables_and_Probability_Density_Functions)
+Functions](Random-Variables-and-Probability-Density-Functions)
 
 Let us consider first the case of two independent Generalized Gaussian
 sources with shape parameter <img src="https://latex.codecogs.com/svg.latex?\rho = 3/2">.
@@ -94,7 +94,7 @@ will lead to a covariance matrix of <img src="https://latex.codecogs.com/svg.lat
 covariance matrix, it is impossible to determine a unique linear basis
 from the covariance alone. Matrices, unlike scalar real numbers,
 gnerally have an infinite number of "square roots". See
-[Linear_Representations_and_Basis_Vectors](Linear_Representations_and_Basis_Vectors)
+[Linear Representations and Basis Vectors](Linear-Representations-and-Basis-Vectors)
 for more information. As shown in that section, PCA can be used to
 determine the subspace in which the data resides if it is not full rank.
 
@@ -113,7 +113,7 @@ x = A*s;
 We produce two sets of decorrelated sources, one that simply projects
 onto the eigenvectors, and the other which uses the unique symmetric
 square root "sphering" matrix (see [Linear Representations and Basis
-Vectors](Linear_Representations_and_Basis_Vectors) for more
+Vectors](Linear-Representations-and-Basis-Vectors) for more
 detail.)
 
 ```

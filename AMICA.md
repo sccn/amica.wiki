@@ -46,7 +46,7 @@ features of AMICA include:
 #### AMICA Mathematical Explanation
 
 For an explanation of how AMICA works, see this
-[page](/Amica_Mathematical_Explanation "wikilink").
+[page](Amica-Mathematical-Explanation).
 
 #### AMICA software releases
 
@@ -196,7 +196,7 @@ page](https://sccn.ucsd.edu/wiki/EEGLAB_Extensions).
 
 Note: the following sources may not be up-to-date
 
--   Amica_Download on wiki: <https://sccn.ucsd.edu/wiki/Amica_Download>
+-   Amica Download on wiki: [Amica Download](Amica-Download)
 
 ### Install AMICA
 
