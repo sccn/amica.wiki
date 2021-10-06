@@ -281,7 +281,7 @@ EEGLAB preprocessing steps and post-analyses. A sample code below:
 
 <div style="display:table; width:auto;">
 
-    %% test_script_amica_nsg.m
+    %% test_script_amica.m
     % add eeglab to path
     eeglab; close;
     
@@ -298,14 +298,13 @@ EEGLAB preprocessing steps and post-analyses. A sample code below:
     
     % run amica on NSG
     outdir = [ pwd filesep 'amicaouttmp' filesep ];
-    runamica15_nsg(EEG.data, 'num_models',num_models, 'outdir',outdir, ...
+    runamica15(EEG.data, 'num_models',num_models, 'outdir',outdir, ...
         'numprocs', numprocs, 'max_threads', max_threads, 'max_iter',max_iter);
 
 </div>
 
-Note that *runamica15_nsg* function is called rather than *runamica15*,
-which calls the binary compiled on Comet supercomputer that allows for
-multi-threads and multi-nodes parallel processing. Recommend set
+The *runamica15* function will call the binary compiled on Expanse supercomputer that allows for
+multi-threads and multi-nodes parallel processing. Comprehensive parameters evaluation haven't been completed yet for AMICA on Expanse. But the parameters recommended for the old Comet system still works on Expanse. Recommend set
 *max_threads* to 24 since each submitted job will be assigned a node
 which contains 24 cores on Comet. Requesting more than 1 node is made
 available by setting *numproc* larger than 1 (max 4 nodes). Be sure to
@@ -382,7 +381,7 @@ total number of parameters to be estimated (M x N^2 + M x N x (4k + 1) +
 M), where M is the number of models, N is the number of channels, and K
 is the number of generalized Gaussians for estimating the PDFs.
 
-Below is the runtime analysis of AMICA with multiple threads on [Comet,
+Analysis for the new Expanse supercomputer is still pending. Below is the runtime analysis of AMICA with multiple threads on [Comet,
 San Diego Supercomputer Center
 (SDSC)](https://www.sdsc.edu/support/user_guides/comet.html):
 
