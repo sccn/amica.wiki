@@ -17,7 +17,7 @@ instructions on downloading, installing, and running AMICA.
 
 32 bit
 
-[64 bit](Amica12win64.zip)
+[64 bit](https://linkify.me/HxsKynA)
 
 ### Mac
 
