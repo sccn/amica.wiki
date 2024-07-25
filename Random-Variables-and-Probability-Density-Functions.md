@@ -169,7 +169,7 @@ is given by the formula,
 
 <img src="https://latex.codecogs.com/svg.latex? p_{\mathbf{x} }(\mathbf{x}) = \|\det \mathbf{A}\|^{-1}p_{\mathbf{s} }(\mathbf{A}^{-1}\mathbf{x}) ">
 
-If <img src="https://latex.codecogs.com/svg.latex?\mathbf{A}"> is not square, but rather is "undercomplete", <m>n\times r</m> with <img src="https://latex.codecogs.com/svg.latex?r\<n">, then PCA analysis can readily identifyan orthonormal basis for the <img src="https://latex.codecogs.com/svg.latex?r">-dimensional subspace in which thedata resides, and subsequent processing, e.g. ICA, can generally be
+If <img src="https://latex.codecogs.com/svg.latex?\mathbf{A}"> is not square, but rather is "undercomplete", <m>times r</m> with <img src="https://latex.codecogs.com/svg.latex?r">, then PCA analysis can readily identifyan orthonormal basis for the <img src="https://latex.codecogs.com/svg.latex?r">-dimensional subspace in which thedata resides, and subsequent processing, e.g. ICA, can generally be
 carried out in the reduced <img src="https://latex.codecogs.com/svg.latex?r">-dimensional space and a square <m>r\\times r</m> linear transformation.
 
 If there is additional non-negligible noise in the undercomplete or
