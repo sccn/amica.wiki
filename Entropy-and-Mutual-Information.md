@@ -12,7 +12,3 @@ In terms of entropy, the mutual information can be written,
 ![](https://latex.codecogs.com/svg.latex?I(X;Y)%20=%20H(X)%20+%20H(Y)%20-%20H(X,Y))
 
 With a reasonable number of samples, we can estimate the bivariate entropy.
-
-# Mutual Information Reduction (MIR)
-
-# Statistics of Entropy and Mutual Information
