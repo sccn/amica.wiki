@@ -40,6 +40,9 @@ is distributed <img src="https://latex.codecogs.com/svg.latex?\mathcal{GG}(x;0,1
 <img src="https://latex.codecogs.com/svg.latex?Y \sim \text{Gamma}(1/\rho,1)\\ S \sim \mbox{$\frac{1}{2}$}\, \[S=-1\] +
 \mbox{$\frac{1}{2}$}\, \[S=1\]\\ \mu + \beta^{-1/2} S \cdot \|Y\|^{1/\rho} \sim \mathcal{GG}(x;\mu,\beta,\rho)">
 
+<img src="https://latex.codecogs.com/svg.latex?Y &\sim \text{Gamma}\left(\frac{1}{\rho}, 1\right) S &\sim \frac{1}{2} \cdot \mathbb{I}(S = -1) + \frac{1}{2} \cdot \mathbb{I}(S = 1) \mu + \beta^{-1/2} S \cdot \|Y\|^{1/\rho} &\sim \mathcal{GG}(x; \mu, \beta, \rho)">
+
+
 where the density of <img src="https://latex.codecogs.com/svg.latex?S"> is written in a non-standard butsuggestive form.
 
 Matlab Code
