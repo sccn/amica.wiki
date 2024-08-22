@@ -37,16 +37,7 @@ transformation of Gamma random samples, using the fact that if <img src="https:/
 
 is distributed <img src="https://latex.codecogs.com/svg.latex?\mathcal{GG}(x;0,1,\rho)">. That is,
 
-<img src="https://latex.codecogs.com/svg.latex?Y \sim \text{Gamma}(1/\rho,1)\\ S \sim \mbox{$\frac{1}{2}$}\, \[S=-1\] +
-\mbox{$\frac{1}{2}$}\, \[S=1\]\\ \mu + \beta^{-1/2} S \cdot \|Y\|^{1/\rho} \sim \mathcal{GG}(x;\mu,\beta,\rho)">
-
-<img src="https://latex.codecogs.com/svg.latex?Y &\sim \text{Gamma}\left(\frac{1}{\rho}, 1\right) S &\sim \frac{1}{2} \cdot \mathbb{I}(S = -1) + \frac{1}{2} \cdot \mathbb{I}(S = 1) \mu + \beta^{-1/2} S \cdot \|Y\|^{1/\rho} &\sim \mathcal{GG}(x; \mu, \beta, \rho)">
-
-<img src="https://quicklatex.com/latex3.f/3b/289cb8d9db1f926163107ab26185b23b.png?Y \sim \text{Gamma}(1/\rho,1)\\ S \sim \frac{1}{2} \cdot \mathbb{I}(S = -1) + \frac{1}{2} \cdot \mathbb{I}(S = 1)\\ \mu + \beta^{-1/2} S \cdot \|Y\|^{1/\rho} \sim \mathcal{GG}(x; \mu, \beta, \rho)">
-
-<img src="https://latex2image.joeraut.com/generate.php?Y \sim \text{Gamma}(1/\rho,1)\\ S \sim \frac{1}{2} \cdot \mathbb{I}(S = -1) + \frac{1}{2} \cdot \mathbb{I}(S = 1)\\ \mu + \beta^{-1/2} S \cdot \|Y\|^{1/\rho} \sim \mathcal{GG}(x; \mu, \beta, \rho)">
-
-<img src="http://www.hostmath.com/Show.aspx?tex=Y \sim \text{Gamma}(1/\rho,1)\\ S \sim \frac{1}{2} \cdot \mathbb{I}(S = -1) + \frac{1}{2} \cdot \mathbb{I}(S = 1)\\ \mu + \beta^{-1/2} S \cdot \|Y\|^{1/\rho} \sim \mathcal{GG}(x; \mu, \beta, \rho)">
+<img width="605" alt="Screenshot 2024-08-22 at 14 47 08" src="https://github.com/user-attachments/assets/537b68f7-7e2c-45f7-8982-5a5c28c22d21">
 
 where the density of <img src="https://latex.codecogs.com/svg.latex?S"> is written in a non-standard butsuggestive form.
 
